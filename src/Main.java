@@ -11,6 +11,7 @@ public class Main {
         System.out.println("O salário Bruto é" + salarioBruto);
         System.out.println("% INSS("+ perinss + "): R$" +vlrinss);
         System.out.println("% IR("+ perir + "%):R$" + vlrir);
+
         System.out.println("Salario Liquido: R$ " + salarioLiquido);
     }
 }
